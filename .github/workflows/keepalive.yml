@@ -1,0 +1,18 @@
+# Free Supabase projects pause after 7 idle days. Call a tiny function once a day.
+name: Keep Supabase awake
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call keepalive()
+        run: |
+          curl --fail --silent --show-error -X POST \
+            "https://ebullodbmgqojfvkwiok.supabase.co/rest/v1/rpc/keepalive" \
+            -H "apikey: sb_publishable_6Jkb0VVojjWAVpenaf_e0w_JXFBx2rJ" \
+            -H "Content-Type: application/json" -d '{}'
