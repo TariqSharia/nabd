@@ -63,7 +63,7 @@ See [`public/privacy.html`](public/privacy.html). No trackers, no analytics, no 
 
 ## Credits
 
-Product designed and directed by Tariq Sharia; code written with AI assistance and reviewed by him.
+Designed and built by [Tariq Sharia](https://github.com/TariqSharia) with AI-assisted development.
 
 ## License
 
